@@ -1,3 +1,7 @@
+![Maison storefront](docs/preview.png)
+
+*Storefront hero.*
+
 # Maison
 
 A React storefront built as my final project for the ITI front-end track.
