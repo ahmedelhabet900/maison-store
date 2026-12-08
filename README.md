@@ -1,16 +1,30 @@
-# React + Vite
+# Maison
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React storefront built as my final project for the ITI front-end track.
 
-Currently, two official plugins are available:
+Live: https://maison-project-drab.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What is in it
 
-## React Compiler
+- Home page with a hero, category tiles and a product grid
+- Product listing with category filters and search
+- Product details page
+- Cart and wishlist, held in React context
+- Login, signup and a checkout page
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Stack
 
-## Expanding the ESLint configuration
+React 19, Vite, Tailwind CSS 4, React Router 7, axios, lucide-react icons.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Product and category data come from public demo APIs (DummyJSON and Fake Store API). This is a front-end project: it has no backend of its own.
+
+## Run it locally
+
+```bash
+git clone https://github.com/ahmedelhabet900/maison-store.git
+cd maison-store
+npm install
+npm run dev
+```
+
+`npm run build` produces the production build.
